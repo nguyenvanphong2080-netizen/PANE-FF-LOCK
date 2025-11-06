@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1, viewport-fit=cover" />
+  <title>Panel — phương rose 🥷🏻</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="panel-header">
+      <h1>Panel AIM</h1>
+      <p class="admin">Admin: <strong>phương rose 🥷🏻</strong></p>
+    </header>
+
+    <section class="controls">
+      <div class="grid">
+        <label class="fn-card"><input type="checkbox" class="fn-checkbox" data-key="aimbot"><span>Aimbot</span></label>
+        <label class="fn-card"><input type="checkbox" class="fn-checkbox" data-key="aimlock"><span>Aimlock</span></label>
+        <label class="fn-card"><input type="checkbox" class="fn-checkbox" data-key="norecoil"><span>NoRecoil</span></label>
+        <label class="fn-card"><input type="checkbox" class="fn-checkbox" data-key="nhay"><span>Nhạy</span></label>
+        <label class="fn-card"><input type="checkbox" class="fn-checkbox" data-key="headlock"><span>Headlock</span></label>
+        <label class="fn-card"><input type="checkbox" class="fn-checkbox" data-key="sensitivity"><span>Sensitivity</span></label>
+      </div>
+
+      <div class="actions">
+        <button id="enableAll" class="btn">Bật tất cả</button>
+        <button id="disableAll" class="btn outline">Tắt tất cả</button>
+      </div>
+
+      <div id="log" class="log">Sẵn sàng.</div>
+    </section>
+  </main>
+
+  <audio id="sndOn"><source src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_8d1b5b1f02.mp3?filename=button-16.mp3" type="audio/mpeg"></audio>
+  <audio id="sndOff"><source src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_5b0c2e1f2f.mp3?filename=button-5.mp3" type="audio/mpeg"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
